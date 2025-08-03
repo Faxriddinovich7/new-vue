@@ -5,6 +5,7 @@
   <headerEnd />
   <MainSection />
   <footerMain />
+  <category/>
 </template>
 
 <script setup>
@@ -14,6 +15,7 @@ import headerMenu from './components/headermenu.vue'
 import headerEnd from './components/headerEnd.vue'
 import MainSection from './components/main.vue'
 import footerMain from './components/footer.vue'
+import Category from "./components/category.vue";
 </script>
 
 
