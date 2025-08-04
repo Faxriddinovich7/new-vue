@@ -1,7 +1,6 @@
 <template>
-  <div class="grid grid-cols-3 gap-4">
+  <div class="grid grid-cols-3 gap-4 mb-8">
     <div class="col-span-2 space-y-4">
-      <!-- 1-chi card -->
       <div class="p-4 border rounded-xl shadow bg-white flex gap-4">
         <img src="../assets/android.png" class="w-40 h-40 object-contain" />
         <div class="flex-1 flex flex-col justify-between">
@@ -19,8 +18,6 @@
           <p class="text-black-800 mt-4">In stock</p>
         </div>
       </div>
-
-      <!-- 2-chi card -->
       <div class="p-4 border rounded-xl shadow bg-white flex gap-4">
         <img src="../assets/ipad.png" class="w-40 h-40 object-contain" />
         <div class="flex-1 flex flex-col justify-between">
@@ -39,7 +36,6 @@
         </div>
       </div>
 
-      <!-- 3-chi card -->
       <div class="p-4 border rounded-xl shadow bg-white flex gap-4">
         <img src="../assets/link.png" class="w-40 h-40 object-contain" />
         <div class="flex-1 flex flex-col justify-between">
